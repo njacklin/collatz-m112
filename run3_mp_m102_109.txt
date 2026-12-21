@@ -1,0 +1,8 @@
+m=102: Kmax=2^72, points=298, worst C/K=0.031834, open shapes=0
+m=103: Kmax=2^73, points=595, worst C/K=0.050456, open shapes=0
+m=104: Kmax=2^74, points=1201, worst C/K=0.079971, open shapes=0
+m=105: Kmax=2^74, points=1215, worst C/K=0.12675, open shapes=0
+m=106: Kmax=2^75, points=2449, worst C/K=0.2009, open shapes=0
+m=107: Kmax=2^76, points=4945, worst C/K=0.31841, open shapes=0
+m=108: Kmax=2^77, points=9980, worst C/K=0.50467, open shapes=0
+m=109: Kmax=2^77, points=10070, worst C/K=0.79989, open shapes=0

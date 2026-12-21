@@ -1,0 +1,15 @@
+# compiled programs
+tworise
+brute_r
+b3nm
+b3idx
+bridx
+b4tab
+brise
+b3fast
+b4check
+*.o
+*.dSYM/
+# regenerated outputs (compare these against the committed files)
+*.new
+__pycache__/
