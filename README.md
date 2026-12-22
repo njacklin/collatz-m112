@@ -66,7 +66,7 @@ The large B_2 points (N up to 23,446) and B_3 points (N up to 3169) take much lo
 | File | What it does |
 |---|---|
 | verify_iv.py | the rigorous run: interval arithmetic plus directed rounding. `python3 verify_iv.py 1 112 2=grid_dense.txt 3=grid3.txt 4=grid4.txt` (about two minutes on one core) |
-| verify_iv_m1_112.txt, verify_iv_m1_113.txt | its output (m = 113 is reported FAILED, as expected). The m = 1..112 file was written before verify_iv.py began printing the `(K=...)` field; otherwise the two agree line for line |
+| verify_iv_m1_112.txt, verify_iv_m1_113.txt | its output (m = 113 is reported FAILED, as expected) |
 | exclude.py, exclude_r.py | the same argument in 120-digit mpmath (non-interval); outputs run3_mp_m102_109.txt, run4_mp_m110_112.txt |
 | exclude_fast.py | double-precision screening version; output run4_fast_m1_112.txt |
 | test_strip.py, test_chain.py | checks of the strip enumeration against a direct scan, and of the chain bound on real trajectories |

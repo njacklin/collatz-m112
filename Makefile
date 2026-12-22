@@ -27,9 +27,8 @@ b4check: b4check.c
 
 verify:
 	$(PYTHON) verify_iv.py 1 112 2=grid_dense.txt 3=grid3.txt 4=grid4.txt > verify_iv_m1_112.new
-	@# verify_iv_m1_112.txt predates the "(K=...)" annotation that verify_iv.py now prints; ignore that field
-	sed 's/ (K=[^)]*)//' verify_iv_m1_112.new | diff verify_iv_m1_112.txt - \
-	  && echo "verify: ALL PROVED, output matches verify_iv_m1_112.txt"
+	diff verify_iv_m1_112.txt verify_iv_m1_112.new \
+	  && echo "verify: ALL PROVED, output identical to verify_iv_m1_112.txt"
 
 controls:
 	-$(PYTHON) verify_iv.py 102 102 2=grid_dense.txt

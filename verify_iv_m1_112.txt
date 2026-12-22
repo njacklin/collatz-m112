@@ -1,113 +1,113 @@
-m=1: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=2: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=3: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=4: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=5: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=6: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=7: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=8: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=9: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=10: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=11: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=12: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=13: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=14: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=15: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=16: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=17: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=18: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=19: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=20: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=21: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=22: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=23: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=24: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=25: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=26: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=27: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=28: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=29: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=30: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=31: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=32: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=33: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=34: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=35: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=36: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=37: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=38: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=39: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=40: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=41: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=42: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=43: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=44: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=45: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=46: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=47: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=48: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=49: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=50: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=51: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=52: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=53: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=54: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=55: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=56: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=57: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=58: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=59: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=60: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=61: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=62: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=63: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000, PROVED
-m=64: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=65: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=66: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=67: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=68: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=69: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=70: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=71: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=72: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=73: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=74: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=75: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=76: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=77: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=78: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=79: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=80: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=81: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=82: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=83: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=84: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=85: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=86: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=87: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=88: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=89: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=90: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000, PROVED
-m=91: Kmax=2^65, points=3 (n0<=2^71: 3), worst C/K <= 0.000000, PROVED
-m=92: Kmax=2^66, points=4 (n0<=2^71: 4), worst C/K <= 0.000000, PROVED
-m=93: Kmax=2^66, points=4 (n0<=2^71: 4), worst C/K <= 0.000000, PROVED
-m=94: Kmax=2^67, points=8 (n0<=2^71: 8), worst C/K <= 0.000000, PROVED
-m=95: Kmax=2^68, points=18 (n0<=2^71: 17), worst C/K <= 0.000082, PROVED
-m=96: Kmax=2^68, points=19 (n0<=2^71: 18), worst C/K <= 0.000130, PROVED
-m=97: Kmax=2^69, points=37 (n0<=2^71: 34), worst C/K <= 0.000318, PROVED
-m=98: Kmax=2^70, points=74 (n0<=2^71: 68), worst C/K <= 0.000505, PROVED
-m=99: Kmax=2^70, points=74 (n0<=2^71: 68), worst C/K <= 0.000800, PROVED
-m=100: Kmax=2^71, points=149 (n0<=2^71: 136), worst C/K <= 0.001268, PROVED
-m=101: Kmax=2^72, points=298 (n0<=2^71: 276), worst C/K <= 0.003184, PROVED
-m=102: Kmax=2^72, points=298 (n0<=2^71: 271), worst C/K <= 0.005047, PROVED
-m=103: Kmax=2^73, points=595 (n0<=2^71: 555), worst C/K <= 0.008000, PROVED
-m=104: Kmax=2^74, points=1201 (n0<=2^71: 1126), worst C/K <= 0.012679, PROVED
-m=105: Kmax=2^74, points=1215 (n0<=2^71: 1128), worst C/K <= 0.021701, PROVED
-m=106: Kmax=2^75, points=2449 (n0<=2^71: 2293), worst C/K <= 0.034396, PROVED
-m=107: Kmax=2^76, points=4945 (n0<=2^71: 4660), worst C/K <= 0.054516, PROVED
-m=108: Kmax=2^77, points=9980 (n0<=2^71: 9459), worst C/K <= 0.086406, PROVED
-m=109: Kmax=2^77, points=10070 (n0<=2^71: 9460), worst C/K <= 0.136951, PROVED
-m=110: Kmax=2^78, points=20321 (n0<=2^71: 19203), worst C/K <= 0.359040, PROVED
-m=111: Kmax=2^79, points=41001 (n0<=2^71: 38948), worst C/K <= 0.569065, PROVED
-m=112: Kmax=2^79, points=41370 (n0<=2^71: 38935), worst C/K <= 0.901949, PROVED
+m=1: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=2: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=3: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=4: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=5: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=6: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=7: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=8: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=9: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=10: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=11: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=12: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=13: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=14: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=15: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=16: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=17: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=18: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=19: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=20: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=21: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=22: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=23: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=24: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=25: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=26: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=27: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=28: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=29: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=30: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=31: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=32: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=33: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=34: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=35: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=36: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=37: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=38: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=39: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=40: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=41: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=42: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=43: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=44: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=45: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=46: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=47: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=48: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=49: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=50: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=51: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=52: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=53: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=54: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=55: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=56: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=57: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=58: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=59: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=60: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=61: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=62: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=63: Kmax=2^64, points=0 (n0<=2^71: 0), worst C/K <= 0.000000 (K=None), PROVED
+m=64: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=65: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=66: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=67: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=68: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=69: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=70: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=71: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=72: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=73: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=74: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=75: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=76: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=77: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=78: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=79: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=80: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=81: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=82: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=83: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=84: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=85: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=86: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=87: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=88: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=89: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=90: Kmax=2^64, points=1 (n0<=2^71: 1), worst C/K <= 0.000000 (K=None), PROVED
+m=91: Kmax=2^65, points=3 (n0<=2^71: 3), worst C/K <= 0.000000 (K=None), PROVED
+m=92: Kmax=2^66, points=4 (n0<=2^71: 4), worst C/K <= 0.000000 (K=None), PROVED
+m=93: Kmax=2^66, points=4 (n0<=2^71: 4), worst C/K <= 0.000000 (K=None), PROVED
+m=94: Kmax=2^67, points=8 (n0<=2^71: 8), worst C/K <= 0.000000 (K=None), PROVED
+m=95: Kmax=2^68, points=18 (n0<=2^71: 17), worst C/K <= 0.000082 (K=205632218873398596256), PROVED
+m=96: Kmax=2^68, points=19 (n0<=2^71: 18), worst C/K <= 0.000130 (K=205632218873398596256), PROVED
+m=97: Kmax=2^69, points=37 (n0<=2^71: 34), worst C/K <= 0.000318 (K=77692117359936589403), PROVED
+m=98: Kmax=2^70, points=74 (n0<=2^71: 68), worst C/K <= 0.000505 (K=77692117359936589403), PROVED
+m=99: Kmax=2^70, points=74 (n0<=2^71: 68), worst C/K <= 0.000800 (K=77692117359936589403), PROVED
+m=100: Kmax=2^71, points=149 (n0<=2^71: 136), worst C/K <= 0.001268 (K=77692117359936589403), PROVED
+m=101: Kmax=2^72, points=298 (n0<=2^71: 276), worst C/K <= 0.003184 (K=77692117359936589403), PROVED
+m=102: Kmax=2^72, points=298 (n0<=2^71: 271), worst C/K <= 0.005047 (K=77692117359936589403), PROVED
+m=103: Kmax=2^73, points=595 (n0<=2^71: 555), worst C/K <= 0.008000 (K=77692117359936589403), PROVED
+m=104: Kmax=2^74, points=1201 (n0<=2^71: 1126), worst C/K <= 0.012679 (K=77692117359936589403), PROVED
+m=105: Kmax=2^74, points=1215 (n0<=2^71: 1128), worst C/K <= 0.021701 (K=77692117359936589403), PROVED
+m=106: Kmax=2^75, points=2449 (n0<=2^71: 2293), worst C/K <= 0.034396 (K=77692117359936589403), PROVED
+m=107: Kmax=2^76, points=4945 (n0<=2^71: 4660), worst C/K <= 0.054516 (K=77692117359936589403), PROVED
+m=108: Kmax=2^77, points=9980 (n0<=2^71: 9459), worst C/K <= 0.086406 (K=77692117359936589403), PROVED
+m=109: Kmax=2^77, points=10070 (n0<=2^71: 9460), worst C/K <= 0.136951 (K=77692117359936589403), PROVED
+m=110: Kmax=2^78, points=20321 (n0<=2^71: 19203), worst C/K <= 0.359040 (K=27444133206411171953), PROVED
+m=111: Kmax=2^79, points=41001 (n0<=2^71: 38948), worst C/K <= 0.569065 (K=27444133206411171953), PROVED
+m=112: Kmax=2^79, points=41370 (n0<=2^71: 38935), worst C/K <= 0.901949 (K=27444133206411171953), PROVED
 ALL PROVED
